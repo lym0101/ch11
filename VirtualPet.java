@@ -6,7 +6,8 @@ public class VirtualPet {
 		
 	}
 	public VirtualPet(String n) {
-		
+		hunger = 5;
+		happiness = 5;
 	}
 	public VirtualPet (String name, int hunger, int happiness){
 		this.name = name;
