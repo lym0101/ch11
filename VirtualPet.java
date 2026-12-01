@@ -37,7 +37,7 @@ public class VirtualPet {
 		}
 	}
 	public boolean isHappy() {
-		while(happiness >=7 && hunger <=4){
+		while(happiness >=7&& hunger <=4){
 			return true;
 		}
 	}
